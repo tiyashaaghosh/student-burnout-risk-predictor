@@ -138,16 +138,4 @@ Accuracy: 87.45%
 Project dataset created in data/project_training_dataset.csv
 ```
 
-Verified prediction sample excerpt:
-```text
-Prediction Result
------------------
-Student Name : Neha Shah
-Roll Number  : 102
-Predicted Risk Level : LOW
-```
-
-Full verified console transcripts are included in:
-- [examples/sample_console_training.txt](examples/sample_console_training.txt)
-- [examples/sample_console_prediction.txt](examples/sample_console_prediction.txt)
 
