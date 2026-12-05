@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+*.class
+bin/
+build/
+out/
+
+output/

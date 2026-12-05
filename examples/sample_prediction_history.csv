@@ -1,0 +1,8 @@
+date,name,roll_number,anxiety_level,self_esteem,depression,sleep_quality,academic_performance,study_load,social_support,peer_pressure,pending_task_count,total_pending_hours,average_task_difficulty,class_value,risk_label
+Thu Apr 16 12:43:04 IST 2026,Tiyasha Ghosh,75,7,4,3,1,9,8,8,6,2,75.0,5.5,2,HIGH
+Thu Apr 16 12:44:57 IST 2026,Tiyasha Ghosh,75,8,3,5,1,9,8,7,7,1,7.0,6.0,1,MODERATE
+Thu Apr 16 12:50:28 IST 2026,Tiyasha Ghosh,75,9,2,6,4,8,2,1,7,1,12.0,2.0,2,HIGH
+Thu Apr 16 12:53:14 IST 2026,Bhumika,75,1,3,6,5,3,7,8,1,1,10.0,2.0,0,LOW
+Fri Apr 17 02:17:18 IST 2026,Manasa,102,7,4,6,5,6,8,5,7,1,4.5,8.0,1,MODERATE
+Fri Apr 17 02:17:18 IST 2026,Manasa,102,7,4,6,5,6,8,5,7,1,2.0,6.0,1,MODERATE
+Sat Apr 18 19:20:15 IST 2026,Manasa,102,7,4,6,5,6,8,5,7,0,0.0,0.0,0,LOW

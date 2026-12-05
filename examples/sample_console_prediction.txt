@@ -1,0 +1,81 @@
+
+Student Burnout / Mental Health Risk Predictor
+1. Train NaiveBayes Model
+2. Predict Student Risk
+3. Task Management
+4. Exit
+Enter your choice: 
+Enter Student Details
+Enter student name: Enter roll number: 
+Student Questionnaire
+Please answer each question using a whole number from 1 to 10.
+
+Anxiety Level:
+This shows how anxious or worried the student usually feels.
+Enter a whole number from 1 to 10.
+1 = very calm, 10 = extremely anxious.
+Enter value: 
+Self Esteem:
+This shows how confident and positive the student feels about themselves.
+Enter a whole number from 1 to 10.
+1 = very low confidence, 10 = very strong confidence.
+Enter value: 
+Depression:
+This shows how sad, low, or emotionally down the student usually feels.
+Enter a whole number from 1 to 10.
+1 = not feeling low, 10 = feeling very low.
+Enter value: 
+Sleep Quality:
+This shows how good or restful the student's sleep usually is.
+Enter a whole number from 1 to 10.
+1 = very poor sleep, 10 = very good sleep.
+Enter value: 
+Academic Performance:
+This shows how well the student is doing in studies overall.
+Enter a whole number from 1 to 10.
+1 = doing very poorly, 10 = doing very well.
+Enter value: 
+Study Load:
+This shows how heavy or stressful the student's study work feels.
+Enter a whole number from 1 to 10.
+1 = very light study load, 10 = very heavy study load.
+Enter value: 
+Social Support:
+This shows how much help and support the student feels from other people.
+Enter a whole number from 1 to 10.
+1 = almost no support, 10 = very strong support.
+Enter value: 
+Peer Pressure:
+This shows how much pressure the student feels from classmates or friends.
+Enter a whole number from 1 to 10.
+1 = no pressure, 10 = very high pressure.
+Enter value: 
+Enter Academic Tasks For Prediction
+Using task file: output/student_tasks/102_Neha Shah_Task.csv
+How many tasks do you want to enter? (0 to 20): 
+Task Values Used For Prediction
+Pending Tasks          : 0
+Total Pending Hours    : 0.0
+Average Task Difficulty: 0.0
+
+Prediction Result
+-----------------
+Student Name : Neha Shah
+Roll Number  : 102
+Predicted Risk Level : LOW
+Date         : Sat Apr 18 19:21:41 IST 2026
+
+Task Summary
+------------
+Pending Tasks          : 0
+Total Pending Hours    : 0.0
+Average Task Difficulty: 0.0
+
+Student data, task data, and prediction saved in files.
+
+Student Burnout / Mental Health Risk Predictor
+1. Train NaiveBayes Model
+2. Predict Student Risk
+3. Task Management
+4. Exit
+Enter your choice: Program closed.

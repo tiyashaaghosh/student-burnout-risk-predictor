@@ -1,0 +1,30 @@
+
+Student Burnout / Mental Health Risk Predictor
+1. Train NaiveBayes Model
+2. Predict Student Risk
+3. Task Management
+4. Exit
+Enter your choice: Model trained successfully.
+Features used in model:
+1. anxiety_level
+2. self_esteem
+3. depression
+4. sleep_quality
+5. academic_performance
+6. study_load
+7. social_support
+8. peer_pressure
+9. pendingTaskCount
+10. totalPendingHours
+11. averageTaskDifficulty
+Target: stress_level
+Class mapping: 0 = LOW, 1 = MODERATE, 2 = HIGH
+Accuracy: 87.45%
+Project dataset created in data/project_training_dataset.csv
+
+Student Burnout / Mental Health Risk Predictor
+1. Train NaiveBayes Model
+2. Predict Student Risk
+3. Task Management
+4. Exit
+Enter your choice: Program closed.

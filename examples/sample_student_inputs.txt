@@ -1,0 +1,120 @@
+Date: Thu Apr 16 12:15:55 IST 2026
+Name: Tiyasha Ghosh
+Roll Number: 75
+Anxiety Level: 7
+Self Esteem: 6
+Depression: 4
+Sleep Quality: 1
+Academic Performance: 9
+Study Load: 7
+Social Support: 8
+Peer Pressure: 5
+Pending Task Count: 2
+Total Pending Hours: 32.0
+Average Task Difficulty: 4.5
+------------------------------
+Date: Thu Apr 16 12:20:53 IST 2026
+Name: Tiyasha Ghosh
+Roll Number: 33
+Anxiety Level: 1
+Self Esteem: 1
+Depression: 1
+Sleep Quality: 1
+Academic Performance: 1
+Study Load: 1
+Social Support: 1
+Peer Pressure: 1
+Pending Task Count: 1
+Total Pending Hours: 1.0
+Average Task Difficulty: 1.0
+------------------------------
+Date: Thu Apr 16 12:42:18 IST 2026
+Name: Tiyasha Ghosh
+Roll Number: 70
+Anxiety Level: 7
+Self Esteem: 4
+Depression: 3
+Sleep Quality: 1
+Academic Performance: 9
+Study Load: 8
+Social Support: 8
+Peer Pressure: 6
+Pending Task Count: 2
+Total Pending Hours: 75.0
+Average Task Difficulty: 5.5
+------------------------------
+Date: Thu Apr 16 12:44:31 IST 2026
+Name: Tiyasha Ghosh
+Roll Number: 75
+Anxiety Level: 8
+Self Esteem: 3
+Depression: 5
+Sleep Quality: 1
+Academic Performance: 9
+Study Load: 8
+Social Support: 7
+Peer Pressure: 7
+Pending Task Count: 1
+Total Pending Hours: 7.0
+Average Task Difficulty: 6.0
+------------------------------
+Date: Thu Apr 16 12:50:17 IST 2026
+Name: Tiyasha Ghosh
+Roll Number: 75
+Anxiety Level: 9
+Self Esteem: 2
+Depression: 6
+Sleep Quality: 4
+Academic Performance: 8
+Study Load: 2
+Social Support: 1
+Peer Pressure: 7
+Pending Task Count: 1
+Total Pending Hours: 12.0
+Average Task Difficulty: 2.0
+------------------------------
+Date: Thu Apr 16 12:53:05 IST 2026
+Name: Bhumika
+Roll Number: 75
+Anxiety Level: 1
+Self Esteem: 3
+Depression: 6
+Sleep Quality: 5
+Academic Performance: 3
+Study Load: 7
+Social Support: 8
+Peer Pressure: 1
+Pending Task Count: 1
+Total Pending Hours: 10.0
+Average Task Difficulty: 2.0
+------------------------------
+Date: Fri Apr 17 02:17:18 IST 2026
+Name: Manasa
+Roll Number: 102
+Anxiety Level: 7
+Self Esteem: 4
+Depression: 6
+Sleep Quality: 5
+Academic Performance: 6
+Study Load: 8
+Social Support: 5
+Peer Pressure: 7
+Pending Task Count: 1
+Total Pending Hours: 4.5
+Average Task Difficulty: 8.0
+------------------------------
+Date: Sat Apr 18 19:20:15 IST 2026
+Name: Manasa
+Roll Number: 102
+Anxiety Level: 7
+Self Esteem: 4
+Depression: 6
+Sleep Quality: 5
+Academic Performance: 6
+Study Load: 8
+Social Support: 5
+Peer Pressure: 7
+Pending Task Count: 0
+Total Pending Hours: 0.0
+Average Task Difficulty: 0.0
+------------------------------
