@@ -37,7 +37,6 @@ Students can experience academic burnout because of anxiety, study load, poor sl
 - `ProjectFileException` and `ModelLoadException`:
   custom exceptions used in the model training flow
 
-The project also includes a UML class diagram in [docs/uml-class-diagram.png](docs/uml-class-diagram.png).
 
 ## Key Features
 - Train a Naive Bayes model from the provided dataset
@@ -56,42 +55,6 @@ The project also includes a UML class diagram in [docs/uml-class-diagram.png](do
 - Interface style: console-based application
 - Verified environment: OpenJDK 25 in this workspace
 
-## Project Structure
-```text
-student-burnout-risk-predictor-java/
-├── data/
-│   ├── StressLevelDataset.csv
-│   ├── project_training_data.arff
-│   └── project_training_dataset.csv
-├── docs/
-│   └── uml-class-diagram.png
-├── examples/
-│   ├── sample_console_prediction.txt
-│   ├── sample_console_training.txt
-│   ├── sample_prediction_history.csv
-│   ├── sample_student_inputs.txt
-│   └── student_tasks/
-├── lib/
-│   └── weka.jar
-├── models/
-│   └── naive_bayes.model
-├── src/
-│   ├── BaseStudent.java
-│   ├── FileManager.java
-│   ├── InvalidInputException.java
-│   ├── MainApp.java
-│   ├── ModelLoadException.java
-│   ├── ModelPredictor.java
-│   ├── ModelTrainer.java
-│   ├── PredictionResult.java
-│   ├── ProjectFileException.java
-│   ├── StudentData.java
-│   ├── StudentTaskManager.java
-│   ├── Task.java
-│   └── TaskOperations.java
-├── .gitignore
-└── README.md
-```
 
 ## How to Compile and Run
 Run all commands from the project root.
@@ -120,22 +83,6 @@ java --add-opens java.base/java.lang=ALL-UNNAMED -cp "src:lib/weka.jar" MainApp
 4. Exit
 
 
-## Sample Run
-Verified training sample excerpt:
-```text
-Student Burnout / Mental Health Risk Predictor
-1. Train NaiveBayes Model
-2. Predict Student Risk
-3. Task Management
-4. Exit
-Enter your choice: Model trained successfully.
-Features used in model:
-1. anxiety_level
-2. self_esteem
-3. depression
-...
-Accuracy: 87.45%
-Project dataset created in data/project_training_dataset.csv
-```
+
 
 
